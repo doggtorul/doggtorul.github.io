@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392.0 211.7" width="392.0" height="211.7" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="392.0" height="211.7" fill="#ffffff" stroke="none"/>
+<line x1="196.0" y1="185.7" x2="366.0" y2="185.7"/>
+<text x="379.0" y="185.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<line x1="196.0" y1="185.7" x2="335.3" y2="88.2"/>
+<text x="345.9" y="80.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">M</text>
+<line x1="196.0" y1="185.7" x2="254.1" y2="26.0"/>
+<text x="258.6" y="13.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<line x1="196.0" y1="185.7" x2="98.5" y2="46.5"/>
+<text x="91.0" y="35.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">N</text>
+<line x1="196.0" y1="185.7" x2="26.0" y2="185.7"/>
+<text x="13.0" y="185.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<circle cx="196.0" cy="185.7" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="196.0" y="199.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">O</text>
+<path d="M230.0,185.7 A34.0,34.0 0 0 0 223.9,166.2" stroke-width="1.2"/>
+<line x1="223.7" y1="177.0" x2="233.2" y2="174.0" stroke-width="1.2"/>
+<path d="M223.9,166.2 A34.0,34.0 0 0 0 207.6,153.8" stroke-width="1.2"/>
+<line x1="213.7" y1="162.7" x2="219.7" y2="154.8" stroke-width="1.2"/>
+<path d="M203.5,165.1 A22.0,22.0 0 0 0 183.4,167.7" stroke-width="1.2"/>
+<path d="M204.9,161.3 A26.0,26.0 0 0 0 181.1,164.4" stroke-width="1.2"/>
+<line x1="193.8" y1="168.9" x2="192.0" y2="155.0" stroke-width="1.2"/>
+<path d="M183.4,167.7 A22.0,22.0 0 0 0 174.0,185.7" stroke-width="1.2"/>
+<path d="M181.1,164.4 A26.0,26.0 0 0 0 170.0,185.7" stroke-width="1.2"/>
+<line x1="180.9" y1="177.9" x2="168.5" y2="171.4" stroke-width="1.2"/>
+<polyline points="204.2,180.0 198.5,171.8 190.3,177.6" stroke-width="1.2"/>
+</svg>

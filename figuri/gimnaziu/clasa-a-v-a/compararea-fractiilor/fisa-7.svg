@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 532.0 115.8" width="532.0" height="115.8" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="532.0" height="115.8" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="57.9" x2="506.0" y2="57.9"/>
+<line x1="506.0" y1="57.9" x2="491.2" y2="48.9"/>
+<line x1="506.0" y1="57.9" x2="491.2" y2="66.9"/>
+<line x1="26.0" y1="66.1" x2="26.0" y2="49.7"/>
+<line x1="76.6" y1="66.1" x2="76.6" y2="49.7"/>
+<line x1="127.2" y1="66.1" x2="127.2" y2="49.7"/>
+<line x1="177.8" y1="66.1" x2="177.8" y2="49.7"/>
+<line x1="228.4" y1="66.1" x2="228.4" y2="49.7"/>
+<line x1="279.0" y1="66.1" x2="279.0" y2="49.7"/>
+<line x1="329.6" y1="66.1" x2="329.6" y2="49.7"/>
+<line x1="380.2" y1="66.1" x2="380.2" y2="49.7"/>
+<line x1="430.8" y1="66.1" x2="430.8" y2="49.7"/>
+<line x1="481.4" y1="66.1" x2="481.4" y2="49.7"/>
+<text x="26.0" y="75.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">0</text>
+<text x="177.8" y="75.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">1</text>
+<text x="329.6" y="75.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">2</text>
+<text x="481.4" y="75.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">3</text>
+<text x="26.0" y="41.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">O</text>
+<circle cx="127.2" cy="57.9" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="127.2" y="41.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<circle cx="228.4" cy="57.9" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="228.4" y="41.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<circle cx="430.8" cy="57.9" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="430.8" y="41.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+</svg>

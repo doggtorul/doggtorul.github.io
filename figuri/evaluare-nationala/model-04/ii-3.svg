@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184.8 282.0" width="184.8" height="282.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="184.8" height="282.0" fill="#ffffff" stroke="none"/>
+<polygon points="158.8,256.0 26.0,256.0 158.8,26.0" fill="none"/>
+<polyline points="149.8,256.0 149.8,247.0 158.8,247.0" stroke-width="1.2"/>
+<path d="M44.0,256.0 A18.0,18.0 0 0 0 35.0,240.4" stroke-width="1.2"/>
+<text x="168.7" y="265.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<text x="16.1" y="265.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="168.7" y="16.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+</svg>

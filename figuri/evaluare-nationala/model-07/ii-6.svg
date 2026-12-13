@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344.2 282.0" width="344.2" height="282.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="344.2" height="282.0" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="256.0" x2="196.0" y2="256.0"/>
+<line x1="196.0" y1="256.0" x2="318.2" y2="153.5"/>
+<line x1="26.0" y1="128.5" x2="196.0" y2="128.5"/>
+<line x1="196.0" y1="128.5" x2="318.2" y2="26.0"/>
+<line x1="318.2" y1="26.0" x2="148.1" y2="26.0"/>
+<line x1="148.1" y1="26.0" x2="26.0" y2="128.5"/>
+<line x1="26.0" y1="256.0" x2="26.0" y2="128.5"/>
+<line x1="196.0" y1="256.0" x2="196.0" y2="128.5"/>
+<line x1="318.2" y1="153.5" x2="318.2" y2="26.0"/>
+<line x1="26.0" y1="256.0" x2="148.1" y2="153.5" stroke-dasharray="5 4"/>
+<line x1="148.1" y1="153.5" x2="318.2" y2="153.5" stroke-dasharray="5 4"/>
+<line x1="148.1" y1="153.5" x2="148.1" y2="26.0" stroke-dasharray="5 4"/>
+<text x="16.1" y="265.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<text x="205.9" y="265.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="332.2" y="153.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<text x="135.0" y="148.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">D</text>
+<text x="12.0" y="128.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A′</text>
+<text x="208.2" y="135.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B′</text>
+<text x="330.3" y="19.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C′</text>
+<text x="138.2" y="16.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">D′</text>
+<line x1="26.0" y1="256.0" x2="318.2" y2="153.5" stroke-dasharray="5 4"/>
+</svg>

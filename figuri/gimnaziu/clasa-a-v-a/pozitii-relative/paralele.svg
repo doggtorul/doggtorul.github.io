@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 292.0 133.8" width="292.0" height="133.8" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="292.0" height="133.8" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="26.0" x2="266.0" y2="26.0"/>
+<text x="276.4" y="20.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a</text>
+<line x1="26.0" y1="107.8" x2="266.0" y2="107.8"/>
+<text x="276.4" y="101.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">b</text>
+</svg>

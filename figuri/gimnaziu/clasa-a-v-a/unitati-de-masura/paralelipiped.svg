@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312.0 217.0" width="312.0" height="217.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="312.0" height="217.0" fill="#ffffff" stroke="none"/>
+<polygon points="26.0,191.0 248.5,191.0 248.5,57.5 26.0,57.5" fill="none"/>
+<line x1="248.5" y1="191.0" x2="286.0" y2="159.5"/>
+<line x1="248.5" y1="57.5" x2="286.0" y2="26.0"/>
+<line x1="26.0" y1="57.5" x2="63.5" y2="26.0"/>
+<line x1="286.0" y1="159.5" x2="286.0" y2="26.0"/>
+<line x1="286.0" y1="26.0" x2="63.5" y2="26.0"/>
+<line x1="26.0" y1="191.0" x2="63.5" y2="159.5" stroke-dasharray="5 4"/>
+<line x1="63.5" y1="159.5" x2="286.0" y2="159.5" stroke-dasharray="5 4"/>
+<line x1="63.5" y1="159.5" x2="63.5" y2="26.0" stroke-dasharray="5 4"/>
+<text x="137.3" y="205.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">L</text>
+<text x="275.7" y="183.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">l</text>
+<text x="14.0" y="124.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">h</text>
+</svg>
