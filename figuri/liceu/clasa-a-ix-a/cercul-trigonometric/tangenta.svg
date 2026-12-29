@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312.0 312.0" width="312.0" height="312.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="312.0" height="312.0" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="169.4" x2="286.0" y2="169.4"/>
+<polygon points="286.0,169.4 278.6,166.5 278.6,172.4" fill="#1e293b" stroke="none"/>
+<text x="286.0" y="182.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">x</text>
+<line x1="142.6" y1="286.0" x2="142.6" y2="26.0"/>
+<polygon points="142.6,26.0 139.6,33.4 145.5,33.4" fill="#1e293b" stroke="none"/>
+<text x="129.6" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">y</text>
+<text x="133.4" y="178.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">O</text>
+<circle cx="142.6" cy="169.4" r="89.7"/>
+<line x1="232.2" y1="286.0" x2="232.2" y2="26.0" stroke-dasharray="5 4"/>
+<line x1="142.6" y1="169.4" x2="232.2" y2="62.6"/>
+<line x1="232.2" y1="169.4" x2="232.2" y2="62.6"/>
+<path d="M166.6,169.4 A24.0,24.0 0 0 0 158.0,151.1" stroke-width="1.2"/>
+<text x="175.2" y="154.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">t</text>
+<circle cx="232.2" cy="169.4" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="241.4" y="178.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">A</text>
+<circle cx="200.2" cy="100.8" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="198.7" y="83.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">M</text>
+<circle cx="232.2" cy="62.6" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="245.2" y="62.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">T</text>
+<text x="252.2" y="116.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">tg t</text>
+</svg>

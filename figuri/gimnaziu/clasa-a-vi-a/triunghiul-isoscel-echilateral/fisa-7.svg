@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 382.0 203.1" width="382.0" height="203.1" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="382.0" height="203.1" fill="#ffffff" stroke="none"/>
+<polygon points="26.0,168.9 191.0,168.9 108.5,26.0" fill="none"/>
+<text x="16.8" y="178.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="191.0" y="181.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<text x="108.5" y="13.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<line x1="191.0" y1="168.9" x2="356.0" y2="168.9"/>
+<line x1="108.5" y1="26.0" x2="356.0" y2="168.9"/>
+<text x="365.2" y="178.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">D</text>
+<line x1="108.5" y1="160.6" x2="108.5" y2="177.1"/>
+<line x1="142.6" y1="101.6" x2="156.9" y2="93.3"/>
+<line x1="74.4" y1="101.6" x2="60.1" y2="93.3"/>
+<line x1="273.5" y1="160.6" x2="273.5" y2="177.1"/>
+</svg>

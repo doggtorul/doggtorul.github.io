@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 332.0 122.0" width="332.0" height="122.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="332.0" height="122.0" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="61.0" x2="306.0" y2="61.0"/>
+<circle cx="26.0" cy="61.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="26.0" y="47.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<circle cx="166.0" cy="61.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="166.0" y="47.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">M</text>
+<circle cx="306.0" cy="61.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="306.0" y="47.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<line x1="26.0" y1="73.2" x2="26.0" y2="48.8"/>
+<line x1="306.0" y1="73.2" x2="306.0" y2="48.8"/>
+<line x1="91.8" y1="71.5" x2="100.2" y2="50.5"/>
+<line x1="231.8" y1="71.5" x2="240.2" y2="50.5"/>
+</svg>

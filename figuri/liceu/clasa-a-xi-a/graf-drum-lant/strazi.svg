@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352.0 208.3" width="352.0" height="208.3" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="352.0" height="208.3" fill="#ffffff" stroke="none"/>
+<polyline points="38.8,38.8 38.8,169.5"/>
+<polygon points="38.8,166.7 42.9,156.5 34.7,156.5" fill="#1e293b" stroke="none"/>
+<polyline points="38.8,169.5 195.6,169.5"/>
+<polygon points="192.9,169.5 182.6,165.4 182.6,173.5" fill="#1e293b" stroke="none"/>
+<polyline points="195.6,169.5 195.6,38.8"/>
+<polygon points="195.6,41.5 191.5,51.8 199.7,51.8" fill="#1e293b" stroke="none"/>
+<polyline points="195.6,38.8 38.8,38.8"/>
+<polygon points="41.5,38.8 51.8,42.9 51.8,34.7" fill="#1e293b" stroke="none"/>
+<polyline points="38.8,38.8 195.6,169.5"/>
+<polygon points="193.5,167.7 188.3,158.0 183.0,164.3" fill="#1e293b" stroke="none"/>
+<polyline points="195.6,38.8 313.2,104.1"/>
+<polygon points="310.8,102.8 303.8,94.3 299.9,101.4" fill="#1e293b" stroke="none"/>
+<polyline points="313.2,104.1 195.6,169.5"/>
+<polygon points="198.0,168.1 208.9,166.7 204.9,159.6" fill="#1e293b" stroke="none"/>
+<circle cx="38.8" cy="38.8" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="38.8" cy="169.5" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="195.6" cy="169.5" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="195.6" cy="38.8" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="313.2" cy="104.1" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="38.8" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">A</text>
+<text x="26.0" y="169.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">B</text>
+<text x="195.6" y="182.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">C</text>
+<text x="195.6" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">D</text>
+<text x="326.0" y="104.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">E</text>
+</svg>

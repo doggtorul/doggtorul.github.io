@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352.0 193.4" width="352.0" height="193.4" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="352.0" height="193.4" fill="#ffffff" stroke="none"/>
+<polyline points="106.3,39.4 220.9,39.4"/>
+<polygon points="218.0,39.4 207.8,35.3 207.8,43.5" fill="#1e293b" stroke="none"/>
+<polyline points="220.9,39.4 220.9,154.0"/>
+<polygon points="220.9,151.2 225.0,140.9 216.8,140.9" fill="#1e293b" stroke="none"/>
+<polyline points="220.9,154.0 106.3,154.0"/>
+<polygon points="109.1,154.0 119.3,158.1 119.3,149.9" fill="#1e293b" stroke="none"/>
+<polyline points="106.3,154.0 106.3,39.4"/>
+<polygon points="106.3,42.2 102.2,52.5 110.3,52.5" fill="#1e293b" stroke="none"/>
+<polyline points="220.9,39.4 312.6,96.7"/>
+<polygon points="310.2,95.2 303.7,86.3 299.4,93.2" fill="#1e293b" stroke="none"/>
+<polyline points="312.6,96.7 220.9,154.0"/>
+<polygon points="223.3,152.5 234.2,150.6 229.8,143.6" fill="#1e293b" stroke="none"/>
+<polyline points="106.3,154.0 26.0,154.0"/>
+<polygon points="28.9,154.0 39.1,158.1 39.1,149.9" fill="#1e293b" stroke="none"/>
+<polyline points="312.6,96.7 106.3,154.0"/>
+<polygon points="109.0,153.3 120.0,154.5 117.8,146.6" fill="#1e293b" stroke="none"/>
+<circle cx="106.3" cy="39.4" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="220.9" cy="39.4" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="220.9" cy="154.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="106.3" cy="154.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="312.6" cy="96.7" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="26.0" cy="154.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="106.3" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">1</tspan></text>
+<text x="220.9" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">2</tspan></text>
+<text x="220.9" y="167.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">3</tspan></text>
+<text x="106.3" y="167.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">4</tspan></text>
+<text x="326.0" y="96.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">5</tspan></text>
+<text x="26.0" y="140.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">6</tspan></text>
+</svg>

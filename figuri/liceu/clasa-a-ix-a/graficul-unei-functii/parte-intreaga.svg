@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342.0 282.0" width="342.0" height="282.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="342.0" height="282.0" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="147.5" x2="316.0" y2="147.5"/>
+<polygon points="316.0,147.5 308.6,144.5 308.6,150.5" fill="#1e293b" stroke="none"/>
+<text x="316.0" y="160.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">x</text>
+<line x1="146.5" y1="256.0" x2="146.5" y2="26.0"/>
+<polygon points="146.5,26.0 143.5,33.4 149.4,33.4" fill="#1e293b" stroke="none"/>
+<text x="133.5" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">y</text>
+<text x="137.3" y="156.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">O</text>
+<line x1="57.2" y1="144.0" x2="57.2" y2="151.0"/>
+<text x="57.2" y="161.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">−2</tspan></text>
+<line x1="101.8" y1="144.0" x2="101.8" y2="151.0"/>
+<text x="101.8" y="161.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">−1</tspan></text>
+<line x1="191.1" y1="144.0" x2="191.1" y2="151.0"/>
+<text x="191.1" y="161.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">1</tspan></text>
+<line x1="235.7" y1="144.0" x2="235.7" y2="151.0"/>
+<text x="235.7" y="161.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">2</tspan></text>
+<line x1="280.3" y1="144.0" x2="280.3" y2="151.0"/>
+<text x="280.3" y="161.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">3</tspan></text>
+<line x1="143.0" y1="234.3" x2="150.0" y2="234.3"/>
+<text x="129.5" y="234.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">−2</tspan></text>
+<line x1="143.0" y1="190.9" x2="150.0" y2="190.9"/>
+<text x="137.5" y="190.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"></text>
+<line x1="143.0" y1="104.1" x2="150.0" y2="104.1"/>
+<text x="133.5" y="104.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">1</tspan></text>
+<line x1="143.0" y1="60.7" x2="150.0" y2="60.7"/>
+<text x="133.5" y="60.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">2</tspan></text>
+<text x="162.5" y="190.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">−1</tspan></text>
+<line x1="57.2" y1="234.3" x2="101.8" y2="234.3"/>
+<circle cx="57.2" cy="234.3" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="101.8" cy="234.3" r="2.6" fill="#ffffff" stroke-width="1.3"/>
+<line x1="101.8" y1="190.9" x2="146.5" y2="190.9"/>
+<circle cx="101.8" cy="190.9" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="146.5" cy="190.9" r="2.6" fill="#ffffff" stroke-width="1.3"/>
+<line x1="146.5" y1="147.5" x2="191.1" y2="147.5"/>
+<circle cx="146.5" cy="147.5" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="191.1" cy="147.5" r="2.6" fill="#ffffff" stroke-width="1.3"/>
+<line x1="191.1" y1="104.1" x2="235.7" y2="104.1"/>
+<circle cx="191.1" cy="104.1" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="235.7" cy="104.1" r="2.6" fill="#ffffff" stroke-width="1.3"/>
+<line x1="235.7" y1="60.7" x2="280.3" y2="60.7"/>
+<circle cx="235.7" cy="60.7" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="280.3" cy="60.7" r="2.6" fill="#ffffff" stroke-width="1.3"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 316.0 272.0" width="316.0" height="272.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="316.0" height="272.0" fill="#ffffff" stroke="none"/>
+<polygon points="114.0,26.0 26.0,246.0 290.0,246.0" fill="none"/>
+<line x1="114.0" y1="26.0" x2="202.0" y2="246.0"/>
+<line x1="290.0" y1="246.0" x2="70.0" y2="136.0"/>
+<text x="114.0" y="12.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<text x="14.5" y="254.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="294.8" y="259.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<text x="56.8" y="131.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">P</text>
+<text x="202.0" y="260.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">M</text>
+<text x="189.9" y="181.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">O</text>
+</svg>

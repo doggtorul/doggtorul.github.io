@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352.0 218.7" width="352.0" height="218.7" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="352.0" height="218.7" fill="#ffffff" stroke="none"/>
+<polygon points="67.7,192.7 317.7,192.7 159.3,26.0" fill="none"/>
+<text x="58.5" y="201.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="326.9" y="201.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<text x="159.3" y="13.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<line x1="26.0" y1="26.0" x2="326.0" y2="26.0"/>
+<text x="14.0" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">D</text>
+<text x="338.0" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">E</text>
+<path d="M139.3,26.0 A20.0,20.0 0 0 0 149.7,43.5" stroke-width="1.2"/>
+<path d="M87.7,192.7 A20.0,20.0 0 0 0 77.3,175.1" stroke-width="1.2"/>
+<path d="M174.5,41.9 A22.0,22.0 0 0 0 181.3,26.0" stroke-width="1.2"/>
+<path d="M177.2,44.8 A26.0,26.0 0 0 0 185.3,26.0" stroke-width="1.2"/>
+<path d="M302.5,176.7 A22.0,22.0 0 0 0 295.7,192.7" stroke-width="1.2"/>
+<path d="M299.8,173.8 A26.0,26.0 0 0 0 291.7,192.7" stroke-width="1.2"/>
+</svg>

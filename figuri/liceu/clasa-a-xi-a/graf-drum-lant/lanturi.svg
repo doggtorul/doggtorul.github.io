@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352.0 221.6" width="352.0" height="221.6" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="352.0" height="221.6" fill="#ffffff" stroke="none"/>
+<line x1="38.8" y1="38.8" x2="38.8" y2="195.6"/>
+<line x1="38.8" y1="195.6" x2="195.6" y2="195.6"/>
+<line x1="195.6" y1="195.6" x2="195.6" y2="38.8"/>
+<line x1="38.8" y1="38.8" x2="195.6" y2="38.8"/>
+<line x1="38.8" y1="195.6" x2="195.6" y2="38.8"/>
+<line x1="195.6" y1="38.8" x2="313.2" y2="38.8"/>
+<line x1="313.2" y1="38.8" x2="313.2" y2="195.6"/>
+<circle cx="38.8" cy="38.8" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="38.8" cy="195.6" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="195.6" cy="195.6" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="195.6" cy="38.8" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="313.2" cy="38.8" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="313.2" cy="195.6" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="38.8" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">1</tspan></text>
+<text x="26.0" y="195.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">2</tspan></text>
+<text x="208.4" y="195.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">3</tspan></text>
+<text x="195.6" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">4</tspan></text>
+<text x="326.0" y="38.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">5</tspan></text>
+<text x="326.0" y="195.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">6</tspan></text>
+</svg>

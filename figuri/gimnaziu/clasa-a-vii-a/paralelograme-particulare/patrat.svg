@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 222.0 222.0" width="222.0" height="222.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="222.0" height="222.0" fill="#ffffff" stroke="none"/>
+<polygon points="32.3,189.7 189.7,189.7 189.7,32.3 32.3,32.3" fill="none"/>
+<line x1="32.3" y1="189.7" x2="189.7" y2="32.3"/>
+<line x1="189.7" y1="189.7" x2="32.3" y2="32.3"/>
+<text x="23.1" y="198.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<text x="198.9" y="198.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="198.9" y="23.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<text x="23.1" y="23.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">D</text>
+<text x="111.0" y="128.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">O</text>
+<polyline points="117.4,117.4 123.7,111.0 117.4,104.6" stroke-width="1.2"/>
+<polyline points="41.3,189.7 41.3,180.7 32.3,180.7" stroke-width="1.2"/>
+<line x1="111.0" y1="183.4" x2="111.0" y2="196.0"/>
+<line x1="183.4" y1="111.0" x2="196.0" y2="111.0"/>
+<line x1="111.0" y1="38.6" x2="111.0" y2="26.0"/>
+<line x1="38.6" y1="111.0" x2="26.0" y2="111.0"/>
+</svg>

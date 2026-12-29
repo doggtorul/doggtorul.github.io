@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 202.0 202.0" width="202.0" height="202.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="202.0" height="202.0" fill="#ffffff" stroke="none"/>
+<polygon points="26.0,176.0 176.0,176.0 26.0,26.0" fill="none"/>
+<polyline points="35.0,176.0 35.0,167.0 26.0,167.0" stroke-width="1.2"/>
+<path d="M163.3,163.3 A18.0,18.0 0 0 0 158.0,176.0" stroke-width="1.2"/>
+<text x="144.7" y="162.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">45°</text>
+<path d="M26.0,44.0 A18.0,18.0 0 0 0 38.7,38.7" stroke-width="1.2"/>
+<text x="43.7" y="64.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">45°</text>
+<text x="101.0" y="188.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">1</text>
+<text x="15.0" y="101.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">1</text>
+<text x="110.9" y="91.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">√2</text>
+</svg>

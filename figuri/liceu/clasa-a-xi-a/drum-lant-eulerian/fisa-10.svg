@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 347.3 262.0" width="347.3" height="262.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="347.3" height="262.0" fill="#ffffff" stroke="none"/>
+<line x1="38.6" y1="81.2" x2="152.3" y2="38.6"/>
+<line x1="152.3" y1="38.6" x2="266.0" y2="81.2"/>
+<line x1="266.0" y1="81.2" x2="308.7" y2="180.8"/>
+<line x1="308.7" y1="180.8" x2="180.8" y2="223.4"/>
+<line x1="180.8" y1="223.4" x2="38.6" y2="195.0"/>
+<line x1="38.6" y1="81.2" x2="38.6" y2="195.0"/>
+<line x1="38.6" y1="81.2" x2="266.0" y2="81.2"/>
+<line x1="266.0" y1="81.2" x2="180.8" y2="223.4"/>
+<circle cx="38.6" cy="81.2" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="152.3" cy="38.6" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="266.0" cy="81.2" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="308.7" cy="180.8" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="180.8" cy="223.4" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="38.6" cy="195.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="26.0" y="81.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">A</text>
+<text x="152.3" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">B</text>
+<text x="277.0" y="74.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">C</text>
+<text x="321.3" y="180.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">D</text>
+<text x="180.8" y="236.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">E</text>
+<text x="26.0" y="195.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">F</text>
+</svg>

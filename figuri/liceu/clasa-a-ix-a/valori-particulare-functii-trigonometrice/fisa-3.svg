@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 302.0 302.0" width="302.0" height="302.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="302.0" height="302.0" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="151.0" x2="276.0" y2="151.0"/>
+<polygon points="276.0,151.0 268.6,148.0 268.6,154.0" fill="#1e293b" stroke="none"/>
+<text x="276.0" y="164.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">x</text>
+<line x1="151.0" y1="276.0" x2="151.0" y2="26.0"/>
+<polygon points="151.0,26.0 148.0,33.4 154.0,33.4" fill="#1e293b" stroke="none"/>
+<text x="138.0" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">y</text>
+<text x="141.8" y="160.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">O</text>
+<circle cx="151.0" cy="151.0" r="92.6"/>
+<line x1="104.7" y1="70.8" x2="151.0" y2="151.0"/>
+<line x1="104.7" y1="70.8" x2="58.4" y2="151.0"/>
+<line x1="104.7" y1="70.8" x2="104.7" y2="151.0" stroke-dasharray="5 4"/>
+<polyline points="104.7,142.0 113.7,142.0 113.7,151.0" stroke-width="1.2"/>
+<circle cx="104.7" cy="70.8" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="98.2" y="59.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">M</text>
+<circle cx="104.7" cy="151.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="104.7" y="164.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">P</text>
+<circle cx="58.4" cy="151.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="49.2" y="160.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">A′</text>
+<circle cx="243.6" cy="151.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="252.8" y="160.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">A</text>
+</svg>

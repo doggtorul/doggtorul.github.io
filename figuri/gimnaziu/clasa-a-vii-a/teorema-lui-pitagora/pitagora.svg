@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 297.5 322.0" width="297.5" height="322.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="297.5" height="322.0" fill="#ffffff" stroke="none"/>
+<polygon points="99.6,197.8 197.8,197.8 197.8,296.0 99.6,296.0" fill="#dbe6fd"/>
+<polygon points="99.6,124.2 99.6,197.8 26.0,197.8 26.0,124.2" fill="#dbe6fd"/>
+<polygon points="197.8,197.8 99.6,124.2 173.3,26.0 271.5,99.6" fill="#dbe6fd"/>
+<polygon points="99.6,197.8 197.8,197.8 99.6,124.2" fill="#ffffff"/>
+<polyline points="108.6,197.8 108.6,188.8 99.6,188.8" stroke-width="1.2"/>
+<text x="148.7" y="246.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">4² = 16</text>
+<text x="62.8" y="161.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">3² = 9</text>
+<text x="185.5" y="111.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">5² = 25</text>
+<text x="90.4" y="207.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<text x="209.1" y="204.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="93.1" y="112.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+</svg>

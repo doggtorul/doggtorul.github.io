@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 262.0 264.9" width="262.0" height="264.9" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="262.0" height="264.9" fill="#ffffff" stroke="none"/>
+<line x1="81.5" y1="58.4" x2="112.7" y2="80.7"/>
+<line x1="149.3" y1="106.8" x2="180.5" y2="129.1"/>
+<line x1="81.5" y1="106.8" x2="112.7" y2="129.1"/>
+<line x1="149.3" y1="155.2" x2="180.5" y2="177.5"/>
+<line x1="81.5" y1="155.2" x2="112.7" y2="177.5"/>
+<line x1="149.3" y1="203.6" x2="180.5" y2="225.8"/>
+<text x="63.3" y="45.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">11</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="131.0" y="45.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">12</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="198.7" y="45.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">13</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="63.3" y="93.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">21</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="131.0" y="93.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">22</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="198.7" y="93.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">23</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="63.3" y="142.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">31</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="131.0" y="142.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">32</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="198.7" y="142.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">33</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="63.3" y="190.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">11</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="131.0" y="190.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">12</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="198.7" y="190.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">13</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="63.3" y="238.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">21</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="131.0" y="238.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">22</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="198.7" y="238.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a<tspan dy="4" font-size="12">23</tspan><tspan dy="-4">&#8203;</tspan></text>
+<line x1="26.0" y1="26.0" x2="26.0" y2="161.5"/>
+<line x1="236.0" y1="26.0" x2="236.0" y2="161.5"/>
+</svg>

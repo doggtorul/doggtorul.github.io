@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334.2 262.0" width="334.2" height="262.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="334.2" height="262.0" fill="#ffffff" stroke="none"/>
+<polyline points="39.1,39.1 39.1,236.0"/>
+<polygon points="39.1,233.2 43.2,223.0 35.0,223.0" fill="#1e293b" stroke="none"/>
+<polyline points="39.1,236.0 295.1,236.0"/>
+<polygon points="292.2,236.0 282.0,231.9 282.0,240.1" fill="#1e293b" stroke="none"/>
+<polyline points="295.1,236.0 39.1,39.1"/>
+<polygon points="41.4,40.8 47.0,50.3 51.9,43.8" fill="#1e293b" stroke="none"/>
+<polyline points="39.1,39.1 295.1,39.1"/>
+<polygon points="292.2,39.1 282.0,35.0 282.0,43.2" fill="#1e293b" stroke="none"/>
+<polyline points="295.1,39.1 39.1,236.0"/>
+<polygon points="41.4,234.3 51.9,231.3 47.0,224.8" fill="#1e293b" stroke="none"/>
+<polyline points="295.1,39.1 295.1,236.0"/>
+<polygon points="295.1,233.2 299.1,223.0 291.0,223.0" fill="#1e293b" stroke="none"/>
+<circle cx="39.1" cy="39.1" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="39.1" cy="236.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="295.1" cy="236.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="295.1" cy="39.1" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="39.1" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">A</text>
+<text x="26.0" y="236.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">B</text>
+<text x="308.2" y="236.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">C</text>
+<text x="308.2" y="39.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">D</text>
+</svg>

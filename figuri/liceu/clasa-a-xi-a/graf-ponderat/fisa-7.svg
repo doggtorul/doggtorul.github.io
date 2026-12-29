@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352.0 216.3" width="352.0" height="216.3" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="352.0" height="216.3" fill="#ffffff" stroke="none"/>
+<line x1="36.2" y1="108.2" x2="105.4" y2="108.2"/>
+<line x1="105.4" y1="108.2" x2="174.6" y2="38.9"/>
+<line x1="174.6" y1="38.9" x2="243.8" y2="108.2"/>
+<line x1="243.8" y1="108.2" x2="174.6" y2="177.4"/>
+<line x1="174.6" y1="177.4" x2="105.4" y2="108.2"/>
+<line x1="36.2" y1="108.2" x2="36.2" y2="177.4"/>
+<line x1="243.8" y1="108.2" x2="313.1" y2="108.2"/>
+<circle cx="36.2" cy="108.2" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="105.4" cy="108.2" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="174.6" cy="38.9" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="243.8" cy="108.2" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="174.6" cy="177.4" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="36.2" cy="177.4" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="313.1" cy="108.2" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="70.8" y="118.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">8</tspan></text>
+<text x="147.2" y="80.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">5</tspan></text>
+<text x="202.1" y="80.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">7</tspan></text>
+<text x="202.1" y="135.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">6</tspan></text>
+<text x="147.2" y="135.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">9</tspan></text>
+<text x="26.0" y="142.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">4</tspan></text>
+<text x="278.5" y="118.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">3</tspan></text>
+<text x="36.2" y="95.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">A</text>
+<text x="102.0" y="95.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">B</text>
+<text x="174.6" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">C</text>
+<text x="250.3" y="97.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">D</text>
+<text x="174.6" y="190.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">E</text>
+<text x="49.1" y="177.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">F</text>
+<text x="326.0" y="108.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">G</text>
+</svg>

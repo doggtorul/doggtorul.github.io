@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 378.0 192.0" width="378.0" height="192.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="378.0" height="192.0" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="126.0" x2="338.0" y2="126.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="126.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">3</tspan></text>
+<line x1="26.0" y1="104.0" x2="338.0" y2="104.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="104.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">6</tspan></text>
+<line x1="26.0" y1="82.0" x2="338.0" y2="82.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="82.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">9</tspan></text>
+<line x1="26.0" y1="60.0" x2="338.0" y2="60.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="60.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">12</tspan></text>
+<polygon points="58.0,148.0 110.0,148.0 110.0,60.0 58.0,60.0" fill="#d9d9d9"/>
+<text x="84.0" y="161.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">pe jos</tspan></text>
+<polygon points="128.0,148.0 180.0,148.0 180.0,82.0 128.0,82.0" fill="#d9d9d9"/>
+<text x="154.0" y="161.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">autobuz</tspan></text>
+<polygon points="198.0,148.0 250.0,148.0 250.0,104.0 198.0,104.0" fill="#d9d9d9"/>
+<text x="224.0" y="161.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">mașină</tspan></text>
+<polygon points="268.0,148.0 320.0,148.0 320.0,126.0 268.0,126.0" fill="#d9d9d9"/>
+<text x="294.0" y="161.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">bicicletă</tspan></text>
+<line x1="26.0" y1="148.0" x2="352.0" y2="148.0"/>
+<line x1="26.0" y1="148.0" x2="26.0" y2="32.0"/>
+<text x="34.0" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">elevi</tspan></text>
+<text x="189.0" y="180.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14"></tspan></text>
+</svg>

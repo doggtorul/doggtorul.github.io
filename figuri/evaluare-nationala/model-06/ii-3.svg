@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372.0 212.0" width="372.0" height="212.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="372.0" height="212.0" fill="#ffffff" stroke="none"/>
+<polygon points="186.0,26.0 26.0,186.0 346.0,186.0" fill="none"/>
+<line x1="186.0" y1="26.0" x2="186.0" y2="186.0"/>
+<polyline points="179.6,32.4 186.0,38.7 192.4,32.4" stroke-width="1.2"/>
+<text x="186.0" y="12.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<text x="16.1" y="195.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="355.9" y="195.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<text x="186.0" y="200.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">M</text>
+</svg>

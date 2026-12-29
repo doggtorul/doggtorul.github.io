@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352.0 139.0" width="352.0" height="139.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="352.0" height="139.0" fill="#ffffff" stroke="none"/>
+<polygon points="26.0,107.0 146.0,107.0 65.0,26.0" fill="none"/>
+<text x="16.8" y="116.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<text x="155.2" y="116.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="65.0" y="13.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<line x1="86.0" y1="101.0" x2="86.0" y2="113.0"/>
+<line x1="39.1" y1="66.1" x2="49.9" y2="71.3"/>
+<line x1="41.1" y1="61.7" x2="51.9" y2="66.9"/>
+<path d="M42.0,107.0 A16.0,16.0 0 0 0 32.9,92.6" stroke-width="1.2"/>
+<polygon points="206.0,107.0 326.0,107.0 245.0,26.0" fill="none"/>
+<text x="196.8" y="116.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">M</text>
+<text x="335.2" y="116.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">N</text>
+<text x="245.0" y="13.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">P</text>
+<line x1="266.0" y1="101.0" x2="266.0" y2="113.0"/>
+<line x1="219.1" y1="66.1" x2="229.9" y2="71.3"/>
+<line x1="221.1" y1="61.7" x2="231.9" y2="66.9"/>
+<path d="M222.0,107.0 A16.0,16.0 0 0 0 212.9,92.6" stroke-width="1.2"/>
+</svg>

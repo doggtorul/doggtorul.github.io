@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 341.2 262.0" width="341.2" height="262.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="341.2" height="262.0" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="131.0" x2="118.1" y2="131.0"/>
+<line x1="118.1" y1="131.0" x2="210.2" y2="38.9"/>
+<line x1="210.2" y1="38.9" x2="302.3" y2="131.0"/>
+<line x1="302.3" y1="131.0" x2="210.2" y2="223.1"/>
+<line x1="118.1" y1="131.0" x2="210.2" y2="223.1"/>
+<circle cx="26.0" cy="131.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="118.1" cy="131.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="210.2" cy="38.9" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="302.3" cy="131.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="210.2" cy="223.1" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="26.0" y="118.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">A</text>
+<text x="114.8" y="118.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">B</text>
+<text x="210.2" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">C</text>
+<text x="315.2" y="131.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">D</text>
+<text x="210.2" y="236.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">E</text>
+</svg>

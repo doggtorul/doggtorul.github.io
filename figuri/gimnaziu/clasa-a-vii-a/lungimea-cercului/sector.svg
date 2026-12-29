@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 242.0 242.0" width="242.0" height="242.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="242.0" height="242.0" fill="#ffffff" stroke="none"/>
+<circle cx="121.0" cy="121.0" r="95.0"/>
+<polygon points="121.0,121.0 216.0,121.0 215.9,116.9 215.6,112.7 215.2,108.6 214.6,104.5 213.7,100.4 212.8,96.4 211.6,92.4 210.3,88.5 208.8,84.6 207.1,80.9 205.3,77.1 203.3,73.5 201.1,70.0 198.8,66.5 196.4,63.2 193.8,59.9 191.0,56.8 188.2,53.8 185.2,51.0 182.1,48.2 178.8,45.6 175.5,43.2 172.0,40.9 168.5,38.7" fill="#dbe6fd"/>
+<path d="M139.0,121.0 A18.0,18.0 0 0 0 130.0,105.4" stroke-width="1.2"/>
+<text x="152.2" y="103.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">60°</text>
+<circle cx="121.0" cy="121.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="109.7" y="127.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">O</text>
+<text x="229.0" y="121.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<text x="175.0" y="27.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="178.0" y="132.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">R</text>
+</svg>

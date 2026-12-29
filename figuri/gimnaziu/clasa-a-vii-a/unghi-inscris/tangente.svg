@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 321.6 242.0" width="321.6" height="242.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="321.6" height="242.0" fill="#ffffff" stroke="none"/>
+<circle cx="112.0" cy="121.0" r="86.0"/>
+<circle cx="112.0" cy="121.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="99.0" y="121.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">O</text>
+<line x1="295.6" y1="121.0" x2="112.0" y2="121.0"/>
+<line x1="295.6" y1="121.0" x2="116.6" y2="26.0"/>
+<line x1="112.0" y1="121.0" x2="152.4" y2="45.0"/>
+<text x="154.8" y="31.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<polyline points="148.1,52.9 156.1,57.2 160.3,49.2" stroke-width="1.2"/>
+<line x1="226.7" y1="77.9" x2="221.3" y2="88.1"/>
+<line x1="295.6" y1="121.0" x2="116.6" y2="216.0"/>
+<line x1="112.0" y1="121.0" x2="152.4" y2="197.0"/>
+<text x="154.8" y="210.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<polyline points="148.1,189.1 156.1,184.8 160.3,192.8" stroke-width="1.2"/>
+<line x1="221.3" y1="153.9" x2="226.7" y2="164.1"/>
+<line x1="152.4" y1="45.0" x2="152.4" y2="197.0" stroke-dasharray="5 4"/>
+<text x="308.6" y="121.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">P</text>
+</svg>

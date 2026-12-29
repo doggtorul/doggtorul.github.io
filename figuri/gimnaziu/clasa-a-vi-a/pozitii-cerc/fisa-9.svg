@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278.4 322.0" width="278.4" height="322.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="278.4" height="322.0" fill="#ffffff" stroke="none"/>
+<circle cx="84.7" cy="233.1" r="41.9"/>
+<circle cx="84.7" cy="233.1" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="73.2" y="241.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<circle cx="189.5" cy="233.1" r="62.9"/>
+<circle cx="189.5" cy="233.1" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="201.0" y="241.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<circle cx="109.9" cy="109.9" r="83.9"/>
+<circle cx="109.9" cy="109.9" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="109.9" y="95.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<polygon points="84.7,233.1 189.5,233.1 109.9,109.9" fill="none"/>
+</svg>

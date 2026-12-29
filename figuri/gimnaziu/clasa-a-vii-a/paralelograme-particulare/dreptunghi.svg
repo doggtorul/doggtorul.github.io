@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282.0 195.8" width="282.0" height="195.8" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="282.0" height="195.8" fill="#ffffff" stroke="none"/>
+<polygon points="26.0,169.8 256.0,169.8 256.0,26.0 26.0,26.0" fill="none"/>
+<line x1="26.0" y1="169.8" x2="256.0" y2="26.0"/>
+<line x1="256.0" y1="169.8" x2="26.0" y2="26.0"/>
+<text x="16.8" y="178.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<text x="265.2" y="178.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="265.2" y="16.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<text x="16.8" y="16.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">D</text>
+<circle cx="141.0" cy="97.9" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="141.0" y="111.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">O</text>
+<polyline points="35.0,169.8 35.0,160.8 26.0,160.8" stroke-width="1.2"/>
+<polyline points="256.0,160.8 247.0,160.8 247.0,169.8" stroke-width="1.2"/>
+<polyline points="247.0,26.0 247.0,35.0 256.0,35.0" stroke-width="1.2"/>
+<polyline points="26.0,35.0 35.0,35.0 35.0,26.0" stroke-width="1.2"/>
+<line x1="87.3" y1="139.9" x2="79.7" y2="127.7"/>
+<line x1="202.3" y1="127.7" x2="194.7" y2="139.9"/>
+<line x1="194.7" y1="55.8" x2="202.3" y2="68.0"/>
+<line x1="79.7" y1="68.0" x2="87.3" y2="55.8"/>
+</svg>

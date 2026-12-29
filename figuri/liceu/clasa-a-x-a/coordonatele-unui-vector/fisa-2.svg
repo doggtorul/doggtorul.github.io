@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352.0 218.7" width="352.0" height="218.7" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="352.0" height="218.7" fill="#ffffff" stroke="none"/>
+<polygon points="26.0,192.7 26.0,26.0" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="59.3,192.7 59.3,26.0" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="92.7,192.7 92.7,26.0" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="126.0,192.7 126.0,26.0" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="159.3,192.7 159.3,26.0" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="192.7,192.7 192.7,26.0" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="226.0,192.7 226.0,26.0" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="259.3,192.7 259.3,26.0" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="292.7,192.7 292.7,26.0" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="326.0,192.7 326.0,26.0" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="26.0,192.7 326.0,192.7" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="26.0,159.3 326.0,159.3" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="26.0,126.0 326.0,126.0" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="26.0,92.7 326.0,92.7" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="26.0,59.3 326.0,59.3" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<polygon points="26.0,26.0 326.0,26.0" fill="none" stroke="#cbd5e1" stroke-width="0.9"/>
+<line x1="59.3" y1="159.3" x2="192.7" y2="92.7"/>
+<polygon points="192.7,92.7 183.7,93.4 186.7,99.4" fill="#1e293b" stroke="none"/>
+<text x="119.0" y="108.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">u</text>
+<line x1="114.0" y1="97.0" x2="125.0" y2="97.0"/>
+<polygon points="125.0,97.0 120.4,95.1 120.4,98.9" fill="#1e293b" stroke="none"/>
+<line x1="259.3" y1="159.3" x2="226.0" y2="59.3"/>
+<polygon points="226.0,59.3 225.5,68.3 231.8,66.2" fill="#1e293b" stroke="none"/>
+<text x="256.7" y="109.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">v</text>
+<line x1="251.7" y1="98.3" x2="262.7" y2="98.3"/>
+<polygon points="262.7,98.3 258.0,96.5 258.0,100.2" fill="#1e293b" stroke="none"/>
+<line x1="126.0" y1="59.3" x2="59.3" y2="92.7"/>
+<polygon points="59.3,92.7 68.3,91.9 65.3,85.9" fill="#1e293b" stroke="none"/>
+<text x="85.7" y="58.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">w</text>
+<line x1="80.7" y1="47.0" x2="91.7" y2="47.0"/>
+<polygon points="91.7,47.0 87.0,45.1 87.0,48.9" fill="#1e293b" stroke="none"/>
+</svg>

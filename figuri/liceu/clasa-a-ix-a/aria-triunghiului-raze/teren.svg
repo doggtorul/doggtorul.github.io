@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350.8 282.0" width="350.8" height="282.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="350.8" height="282.0" fill="#ffffff" stroke="none"/>
+<polygon points="109.0,112.3 26.0,256.0 291.6,256.0 324.8,26.0" fill="none"/>
+<line x1="109.0" y1="112.3" x2="291.6" y2="256.0" stroke-dasharray="5 4"/>
+<path d="M44.0,256.0 A18.0,18.0 0 0 0 35.0,240.4" stroke-width="1.2"/>
+<text x="59.6" y="238.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">60°</text>
+<text x="95.8" y="107.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<text x="14.5" y="264.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="303.0" y="264.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<text x="334.7" y="16.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">D</text>
+<text x="56.2" y="177.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">5</text>
+<text x="158.8" y="269.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">8</text>
+<text x="321.0" y="142.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">7</text>
+<text x="212.1" y="57.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">7</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 452.0 166.3" width="452.0" height="166.3" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="452.0" height="166.3" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="140.3" x2="426.0" y2="140.3"/>
+<text x="438.0" y="140.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">d</text>
+<line x1="57.7" y1="95.8" x2="153.0" y2="26.0"/>
+<circle cx="57.7" cy="95.8" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="153.0" cy="26.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="48.6" y="86.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<text x="162.2" y="16.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<line x1="57.7" y1="95.8" x2="57.7" y2="140.3" stroke-dasharray="5 4"/>
+<text x="57.7" y="154.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A′</text>
+<polyline points="64.7,140.3 64.7,133.3 57.7,133.3" stroke-width="1.2"/>
+<line x1="153.0" y1="26.0" x2="153.0" y2="140.3" stroke-dasharray="5 4"/>
+<text x="153.0" y="154.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B′</text>
+<polyline points="160.0,140.3 160.0,133.3 153.0,133.3" stroke-width="1.2"/>
+<line x1="200.6" y1="57.7" x2="295.8" y2="57.7"/>
+<circle cx="200.6" cy="57.7" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="295.8" cy="57.7" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="191.4" y="48.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<text x="305.0" y="48.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">D</text>
+<line x1="200.6" y1="57.7" x2="200.6" y2="140.3" stroke-dasharray="5 4"/>
+<text x="200.6" y="154.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C′</text>
+<polyline points="207.6,140.3 207.6,133.3 200.6,133.3" stroke-width="1.2"/>
+<line x1="295.8" y1="57.7" x2="295.8" y2="140.3" stroke-dasharray="5 4"/>
+<text x="295.8" y="154.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">D′</text>
+<polyline points="302.8,140.3 302.8,133.3 295.8,133.3" stroke-width="1.2"/>
+<line x1="362.5" y1="26.0" x2="362.5" y2="102.2"/>
+<circle cx="362.5" cy="26.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="362.5" cy="102.2" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="353.3" y="16.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">E</text>
+<text x="371.7" y="93.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">F</text>
+<line x1="362.5" y1="26.0" x2="362.5" y2="140.3" stroke-dasharray="5 4"/>
+<line x1="362.5" y1="102.2" x2="362.5" y2="140.3" stroke-dasharray="5 4"/>
+<circle cx="362.5" cy="140.3" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="362.5" y="154.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">E′ = F′</text>
+<polyline points="369.5,140.3 369.5,133.3 362.5,133.3" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372.0 189.1" width="372.0" height="189.1" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="372.0" height="189.1" fill="#ffffff" stroke="none"/>
+<polygon points="26.0,163.1 254.6,163.1 254.6,26.0" fill="none"/>
+<text x="13.0" y="163.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="263.8" y="172.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<text x="263.8" y="16.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<polyline points="245.6,163.1 245.6,154.1 254.6,154.1" stroke-width="1.2"/>
+<path d="M56.0,163.1 A30.0,30.0 0 0 0 51.7,147.7" stroke-width="1.2"/>
+<text x="140.3" y="177.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">cateta alăturată</text>
+<text x="121.0" y="71.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">ipotenuza</text>
+<text x="304.6" y="94.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">cateta opusă</text>
+</svg>

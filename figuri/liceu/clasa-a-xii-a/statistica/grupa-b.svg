@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 362.0 192.0" width="362.0" height="192.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="362.0" height="192.0" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="126.0" x2="322.0" y2="126.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="126.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">1</tspan></text>
+<line x1="26.0" y1="104.0" x2="322.0" y2="104.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="104.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">2</tspan></text>
+<line x1="26.0" y1="82.0" x2="322.0" y2="82.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="82.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">3</tspan></text>
+<line x1="26.0" y1="60.0" x2="322.0" y2="60.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="60.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">4</tspan></text>
+<polygon points="58.0,148.0 84.0,148.0 84.0,126.0 58.0,126.0" fill="#d9d9d9"/>
+<text x="71.0" y="161.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">5</tspan></text>
+<polygon points="102.0,148.0 128.0,148.0 128.0,126.0 102.0,126.0" fill="#d9d9d9"/>
+<text x="115.0" y="161.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">6</tspan></text>
+<polygon points="146.0,148.0 172.0,148.0 172.0,126.0 146.0,126.0" fill="#d9d9d9"/>
+<text x="159.0" y="161.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">7</tspan></text>
+<polygon points="190.0,148.0 216.0,148.0 216.0,104.0 190.0,104.0" fill="#d9d9d9"/>
+<text x="203.0" y="161.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">8</tspan></text>
+<polygon points="234.0,148.0 260.0,148.0 260.0,148.0 234.0,148.0" fill="#d9d9d9"/>
+<text x="247.0" y="161.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">9</tspan></text>
+<polygon points="278.0,148.0 304.0,148.0 304.0,82.0 278.0,82.0" fill="#d9d9d9"/>
+<text x="291.0" y="161.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">10</tspan></text>
+<line x1="26.0" y1="148.0" x2="336.0" y2="148.0"/>
+<line x1="26.0" y1="148.0" x2="26.0" y2="32.0"/>
+<text x="34.0" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">elevi</tspan></text>
+<text x="181.0" y="180.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">nota, grupa B</tspan></text>
+</svg>

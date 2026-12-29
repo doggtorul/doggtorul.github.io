@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412.0 259.8" width="412.0" height="259.8" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="412.0" height="259.8" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="233.8" x2="386.0" y2="233.8"/>
+<line x1="26.0" y1="233.8" x2="386.0" y2="26.0"/>
+<line x1="266.0" y1="233.8" x2="386.0" y2="26.0"/>
+<line x1="386.0" y1="26.0" x2="386.0" y2="233.8" stroke-dasharray="5 4"/>
+<polyline points="377.0,233.8 377.0,224.8 386.0,224.8" stroke-width="1.2"/>
+<text x="16.8" y="243.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<text x="266.0" y="246.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="386.0" y="13.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">T</text>
+<text x="395.2" y="243.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">H</text>
+<path d="M60.0,233.8 A34.0,34.0 0 0 0 55.4,216.8" stroke-width="1.2"/>
+<text x="76.2" y="220.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">30°</text>
+<path d="M290.0,233.8 A24.0,24.0 0 0 0 278.0,213.1" stroke-width="1.2"/>
+<text x="302.4" y="212.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">60°</text>
+<text x="146.0" y="247.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">100 m</text>
+</svg>

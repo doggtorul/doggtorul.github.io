@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335.1 292.0" width="335.1" height="292.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="335.1" height="292.0" fill="#ffffff" stroke="none"/>
+<polygon points="225.8,266.0 88.6,37.4 107.6,26.0 244.8,254.6" fill="#eef3fe"/>
+<polygon points="136.8,240.7 210.6,240.7 136.8,117.6" fill="#dbe6fd"/>
+<polygon points="96.2,173.1 170.1,173.1 96.2,50.1" fill="none" stroke-dasharray="5 4"/>
+<line x1="26.0" y1="240.7" x2="309.1" y2="240.7"/>
+<text x="319.5" y="234.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">d</text>
+<line x1="26.0" y1="173.1" x2="170.1" y2="173.1"/>
+<line x1="197.2" y1="173.1" x2="309.1" y2="173.1"/>
+<circle cx="53.1" cy="173.1" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="53.1" y="159.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">M</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 272.0 272.0" width="272.0" height="272.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="272.0" height="272.0" fill="#ffffff" stroke="none"/>
+<circle cx="136.0" cy="136.0" r="110.0"/>
+<line x1="31.4" y1="102.0" x2="136.0" y2="26.0"/>
+<line x1="71.3" y1="225.0" x2="136.0" y2="26.0"/>
+<line x1="71.3" y1="225.0" x2="31.4" y2="102.0"/>
+<line x1="200.7" y1="225.0" x2="136.0" y2="26.0"/>
+<line x1="200.7" y1="225.0" x2="31.4" y2="102.0"/>
+<line x1="200.7" y1="225.0" x2="71.3" y2="225.0"/>
+<line x1="240.6" y1="102.0" x2="136.0" y2="26.0"/>
+<line x1="240.6" y1="102.0" x2="31.4" y2="102.0"/>
+<line x1="240.6" y1="102.0" x2="71.3" y2="225.0"/>
+<line x1="240.6" y1="102.0" x2="200.7" y2="225.0"/>
+<circle cx="136.0" cy="26.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="136.0" y="13.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<circle cx="31.4" cy="102.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="19.0" y="98.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<circle cx="71.3" cy="225.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="63.7" y="235.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<circle cx="200.7" cy="225.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="208.3" y="235.5" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">D</text>
+<circle cx="240.6" cy="102.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="253.0" y="98.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">E</text>
+</svg>

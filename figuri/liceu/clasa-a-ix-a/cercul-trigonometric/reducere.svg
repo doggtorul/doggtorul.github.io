@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352.0 305.1" width="352.0" height="305.1" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="352.0" height="305.1" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="152.6" x2="326.0" y2="152.6"/>
+<polygon points="326.0,152.6 318.6,149.6 318.6,155.5" fill="#1e293b" stroke="none"/>
+<text x="326.0" y="165.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">x</text>
+<line x1="176.0" y1="279.1" x2="176.0" y2="26.0"/>
+<polygon points="176.0,26.0 173.0,33.4 179.0,33.4" fill="#1e293b" stroke="none"/>
+<text x="163.0" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">y</text>
+<text x="166.5" y="171.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">O</text>
+<circle cx="176.0" cy="152.6" r="93.8"/>
+<polygon points="252.8,98.8 99.2,98.8 99.2,206.3 252.8,206.3" fill="none" stroke-dasharray="5 4"/>
+<line x1="252.8" y1="98.8" x2="99.2" y2="206.3"/>
+<line x1="99.2" y1="98.8" x2="252.8" y2="206.3"/>
+<path d="M200.0,152.6 A24.0,24.0 0 0 0 195.7,138.8" stroke-width="1.2"/>
+<text x="210.4" y="142.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">x</text>
+<circle cx="252.8" cy="98.8" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="272.5" y="85.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">M(x)</text>
+<circle cx="99.2" cy="98.8" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="71.4" y="79.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">M(π − x)</text>
+<circle cx="99.2" cy="206.3" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="71.4" y="225.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">M(π + x)</text>
+<circle cx="252.8" cy="206.3" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="282.3" y="227.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">M(2π − x)</text>
+</svg>

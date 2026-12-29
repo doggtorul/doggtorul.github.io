@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352.0 249.1" width="352.0" height="249.1" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="352.0" height="249.1" fill="#ffffff" stroke="none"/>
+<polyline points="38.8,124.6 158.9,38.8"/>
+<polygon points="156.6,40.4 145.9,43.0 150.7,49.7" fill="#1e293b" stroke="none"/>
+<polyline points="158.9,38.8 313.2,38.8"/>
+<polygon points="310.5,38.8 300.2,34.7 300.2,42.9" fill="#1e293b" stroke="none"/>
+<polyline points="313.2,38.8 313.2,210.3"/>
+<polygon points="313.2,207.6 317.3,197.3 309.1,197.3" fill="#1e293b" stroke="none"/>
+<polyline points="313.2,210.3 158.9,210.3"/>
+<polygon points="161.6,210.3 171.8,214.4 171.8,206.2" fill="#1e293b" stroke="none"/>
+<polyline points="158.9,210.3 38.8,124.6"/>
+<polygon points="41.0,126.1 47.0,135.4 51.7,128.8" fill="#1e293b" stroke="none"/>
+<polyline points="38.8,124.6 313.2,210.3"/>
+<polygon points="310.6,209.5 302.0,202.5 299.6,210.3" fill="#1e293b" stroke="none"/>
+<polyline points="313.2,210.3 158.9,38.8"/>
+<polygon points="160.7,40.8 164.5,51.2 170.6,45.7" fill="#1e293b" stroke="none"/>
+<circle cx="38.8" cy="124.6" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="158.9" cy="38.8" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="313.2" cy="38.8" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="313.2" cy="210.3" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="158.9" cy="210.3" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="26.0" y="124.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">1</tspan></text>
+<text x="158.9" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">2</tspan></text>
+<text x="326.0" y="38.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">3</tspan></text>
+<text x="326.0" y="210.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">4</tspan></text>
+<text x="158.9" y="223.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke"><tspan font-style="normal">5</tspan></text>
+</svg>

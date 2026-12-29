@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352.0 182.4" width="352.0" height="182.4" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="352.0" height="182.4" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="156.4" x2="326.0" y2="156.4"/>
+<text x="336.4" y="150.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">d</text>
+<line x1="176.0" y1="26.0" x2="176.0" y2="156.4"/>
+<line x1="176.0" y1="26.0" x2="84.7" y2="156.4"/>
+<line x1="176.0" y1="26.0" x2="260.8" y2="156.4"/>
+<polyline points="185.0,156.4 185.0,147.4 176.0,147.4" stroke-width="1.2"/>
+<circle cx="176.0" cy="26.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="176.0" y="12.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">M</text>
+<circle cx="176.0" cy="156.4" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="176.0" y="170.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">P</text>
+<circle cx="84.7" cy="156.4" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="84.7" y="170.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<circle cx="260.8" cy="156.4" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="260.8" y="170.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+</svg>

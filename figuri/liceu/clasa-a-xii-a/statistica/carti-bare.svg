@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386.0 258.0" width="386.0" height="258.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="386.0" height="258.0" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="192.0" x2="346.0" y2="192.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="192.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">1</tspan></text>
+<line x1="26.0" y1="170.0" x2="346.0" y2="170.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="170.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">2</tspan></text>
+<line x1="26.0" y1="148.0" x2="346.0" y2="148.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="148.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">3</tspan></text>
+<line x1="26.0" y1="126.0" x2="346.0" y2="126.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="126.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">4</tspan></text>
+<line x1="26.0" y1="104.0" x2="346.0" y2="104.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="104.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">5</tspan></text>
+<line x1="26.0" y1="82.0" x2="346.0" y2="82.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="82.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">6</tspan></text>
+<line x1="26.0" y1="60.0" x2="346.0" y2="60.0" stroke="#b8c0cc" stroke-width="1"/>
+<text x="13.0" y="60.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">7</tspan></text>
+<polygon points="58.0,214.0 88.0,214.0 88.0,148.0 58.0,148.0" fill="#d9d9d9"/>
+<text x="73.0" y="227.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">0</tspan></text>
+<polygon points="106.0,214.0 136.0,214.0 136.0,126.0 106.0,126.0" fill="#d9d9d9"/>
+<text x="121.0" y="227.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">1</tspan></text>
+<polygon points="154.0,214.0 184.0,214.0 184.0,60.0 154.0,60.0" fill="#d9d9d9"/>
+<text x="169.0" y="227.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">2</tspan></text>
+<polygon points="202.0,214.0 232.0,214.0 232.0,148.0 202.0,148.0" fill="#d9d9d9"/>
+<text x="217.0" y="227.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">3</tspan></text>
+<polygon points="250.0,214.0 280.0,214.0 280.0,170.0 250.0,170.0" fill="#d9d9d9"/>
+<text x="265.0" y="227.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">4</tspan></text>
+<polygon points="298.0,214.0 328.0,214.0 328.0,192.0 298.0,192.0" fill="#d9d9d9"/>
+<text x="313.0" y="227.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">5</tspan></text>
+<line x1="26.0" y1="214.0" x2="360.0" y2="214.0"/>
+<line x1="26.0" y1="214.0" x2="26.0" y2="32.0"/>
+<text x="34.0" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">elevi</tspan></text>
+<text x="193.0" y="246.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal" font-size="14">cărți citite</tspan></text>
+</svg>

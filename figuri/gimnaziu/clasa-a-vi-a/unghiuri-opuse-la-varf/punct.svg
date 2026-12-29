@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 221.5 272.0" width="221.5" height="272.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="221.5" height="272.0" fill="#ffffff" stroke="none"/>
+<line x1="76.4" y1="138.0" x2="195.5" y2="138.0"/>
+<text x="208.5" y="138.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<line x1="76.4" y1="138.0" x2="35.6" y2="26.0"/>
+<text x="31.2" y="13.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<line x1="76.4" y1="138.0" x2="26.0" y2="246.0"/>
+<text x="20.5" y="257.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">C</text>
+<circle cx="76.4" cy="138.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="89.5" y="128.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">O</text>
+<path d="M102.4,138.0 A26.0,26.0 0 0 0 67.5,113.6" stroke-width="1.2"/>
+<path d="M69.5,119.2 A20.0,20.0 0 0 0 67.9,156.1" stroke-width="1.2"/>
+<path d="M68.2,115.4 A24.0,24.0 0 0 0 66.2,159.7" stroke-width="1.2"/>
+<path d="M65.4,161.6 A26.0,26.0 0 0 0 102.4,138.0" stroke-width="1.2"/>
+<path d="M63.7,165.2 A30.0,30.0 0 0 0 106.4,138.0" stroke-width="1.2"/>
+<path d="M62.0,168.8 A34.0,34.0 0 0 0 110.4,138.0" stroke-width="1.2"/>
+</svg>

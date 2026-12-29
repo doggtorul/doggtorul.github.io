@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352.0 258.7" width="352.0" height="258.7" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="352.0" height="258.7" fill="#ffffff" stroke="none"/>
+<circle cx="279.3" cy="26.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="311.3" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">(b<tspan dy="4" font-size="12">1</tspan><tspan dy="-4">&#8203;</tspan>, f<tspan dy="4" font-size="12">1</tspan><tspan dy="-4">&#8203;</tspan>)</text>
+<circle cx="279.3" cy="67.3" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="311.3" y="67.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">(b<tspan dy="4" font-size="12">1</tspan><tspan dy="-4">&#8203;</tspan>, f<tspan dy="4" font-size="12">2</tspan><tspan dy="-4">&#8203;</tspan>)</text>
+<line x1="152.7" y1="46.7" x2="279.3" y2="26.0"/>
+<line x1="152.7" y1="46.7" x2="279.3" y2="67.3"/>
+<circle cx="152.7" cy="46.7" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="152.7" y="33.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">b<tspan dy="4" font-size="12">1</tspan><tspan dy="-4">&#8203;</tspan></text>
+<circle cx="279.3" cy="108.7" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="311.3" y="108.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">(b<tspan dy="4" font-size="12">2</tspan><tspan dy="-4">&#8203;</tspan>, f<tspan dy="4" font-size="12">1</tspan><tspan dy="-4">&#8203;</tspan>)</text>
+<circle cx="279.3" cy="150.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="311.3" y="150.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">(b<tspan dy="4" font-size="12">2</tspan><tspan dy="-4">&#8203;</tspan>, f<tspan dy="4" font-size="12">2</tspan><tspan dy="-4">&#8203;</tspan>)</text>
+<line x1="152.7" y1="129.3" x2="279.3" y2="108.7"/>
+<line x1="152.7" y1="129.3" x2="279.3" y2="150.0"/>
+<circle cx="152.7" cy="129.3" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="152.7" y="116.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">b<tspan dy="4" font-size="12">2</tspan><tspan dy="-4">&#8203;</tspan></text>
+<circle cx="279.3" cy="191.3" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="311.3" y="191.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">(b<tspan dy="4" font-size="12">3</tspan><tspan dy="-4">&#8203;</tspan>, f<tspan dy="4" font-size="12">1</tspan><tspan dy="-4">&#8203;</tspan>)</text>
+<circle cx="279.3" cy="232.7" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="311.3" y="232.7" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">(b<tspan dy="4" font-size="12">3</tspan><tspan dy="-4">&#8203;</tspan>, f<tspan dy="4" font-size="12">2</tspan><tspan dy="-4">&#8203;</tspan>)</text>
+<line x1="152.7" y1="212.0" x2="279.3" y2="191.3"/>
+<line x1="152.7" y1="212.0" x2="279.3" y2="232.7"/>
+<circle cx="152.7" cy="212.0" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="152.7" y="199.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">b<tspan dy="4" font-size="12">3</tspan><tspan dy="-4">&#8203;</tspan></text>
+<line x1="26.0" y1="129.3" x2="152.7" y2="46.7"/>
+<line x1="26.0" y1="129.3" x2="152.7" y2="129.3"/>
+<line x1="26.0" y1="129.3" x2="152.7" y2="212.0"/>
+<circle cx="26.0" cy="129.3" r="2.6" fill="#1e293b" stroke="none"/>
+</svg>

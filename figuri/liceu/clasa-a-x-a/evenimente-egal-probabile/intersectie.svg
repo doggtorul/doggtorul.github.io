@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 257.4 182.0" width="257.4" height="182.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="257.4" height="182.0" fill="#ffffff" stroke="none"/>
+<polygon points="26.0,156.0 231.4,156.0 231.4,26.0 26.0,26.0" fill="none"/>
+<polygon points="128.7,133.5 131.4,131.5 133.9,129.4 136.3,127.1 138.5,124.6 140.5,122.0 142.4,119.3 144.2,116.4 145.7,113.5 147.0,110.4 148.2,107.3 149.1,104.1 149.8,100.9 150.4,97.6 150.7,94.3 150.8,91.0 150.7,87.7 150.4,84.4 149.8,81.1 149.1,77.9 148.2,74.7 147.0,71.6 145.7,68.5 144.2,65.6 142.4,62.7 140.5,60.0 138.5,57.4 136.3,54.9 133.9,52.6 131.4,50.5 128.7,48.5 128.7,48.5 126.0,50.5 123.5,52.6 121.1,54.9 118.9,57.4 116.9,60.0 115.0,62.7 113.2,65.6 111.7,68.5 110.4,71.6 109.2,74.7 108.3,77.9 107.6,81.1 107.0,84.4 106.7,87.7 106.6,91.0 106.7,94.3 107.0,97.6 107.6,100.9 108.3,104.1 109.2,107.3 110.4,110.4 111.7,113.5 113.2,116.4 115.0,119.3 116.9,122.0 118.9,124.6 121.1,127.1 123.5,129.4 126.0,131.5 128.7,133.5" fill="#d9d9d9"/>
+<circle cx="98.8" cy="91.0" r="52.0"/>
+<circle cx="158.6" cy="91.0" r="52.0"/>
+<text x="75.4" y="91.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">A</text>
+<text x="182.0" y="91.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">B</text>
+<text x="218.3" y="146.8" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">Ω</text>
+</svg>

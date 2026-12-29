@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 281.2 252.0" width="281.2" height="252.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="281.2" height="252.0" fill="#ffffff" stroke="none"/>
+<polyline points="93.0,126.0 92.9,118.2 92.6,110.4 92.1,102.7 91.4,95.1 90.5,87.7 89.4,80.6 88.1,73.8 86.6,67.2 85.0,61.1 83.2,55.3 81.3,50.0 79.2,45.1 77.0,40.7 74.7,36.9 72.3,33.6 69.9,30.9 67.3,28.8 64.8,27.2 62.1,26.3 59.5,26.0 56.9,26.3 54.3,27.2 51.7,28.8 49.2,30.9 46.7,33.6 44.3,36.9 42.0,40.7 39.8,45.1 37.7,50.0 35.8,55.3 34.0,61.1 32.4,67.2 30.9,73.8 29.7,80.6 28.6,87.7 27.6,95.1 26.9,102.7 26.4,110.4 26.1,118.2 26.0,126.0 26.1,133.8 26.4,141.6 26.9,149.3 27.6,156.9 28.6,164.3 29.7,171.4 30.9,178.2 32.4,184.8 34.0,190.9 35.8,196.7 37.7,202.0 39.8,206.9 42.0,211.3 44.3,215.1 46.7,218.4 49.2,221.1 51.7,223.2 54.3,224.8 56.9,225.7 59.5,226.0 62.1,225.7 64.8,224.8 67.3,223.2 69.9,221.1 72.3,218.4 74.7,215.1 77.0,211.3 79.2,206.9 81.3,202.0 83.2,196.7 85.0,190.9 86.6,184.8 88.1,178.2 89.4,171.4 90.5,164.3 91.4,156.9 92.1,149.3 92.6,141.6 92.9,133.8 93.0,126.0"/>
+<circle cx="59.5" cy="61.1" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="47.5" y="61.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal">1</tspan></text>
+<circle cx="59.5" cy="104.4" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="47.5" y="104.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal">2</tspan></text>
+<circle cx="59.5" cy="147.6" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="47.5" y="147.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal">3</tspan></text>
+<circle cx="59.5" cy="190.9" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="47.5" y="190.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal">4</tspan></text>
+<polyline points="255.2,126.0 255.1,118.2 254.8,110.4 254.3,102.7 253.5,95.1 252.6,87.7 251.5,80.6 250.3,73.8 248.8,67.2 247.2,61.1 245.4,55.3 243.4,50.0 241.4,45.1 239.2,40.7 236.9,36.9 234.5,33.6 232.0,30.9 229.5,28.8 226.9,27.2 224.3,26.3 221.7,26.0 219.0,26.3 216.4,27.2 213.9,28.8 211.3,30.9 208.9,33.6 206.5,36.9 204.2,40.7 202.0,45.1 199.9,50.0 198.0,55.3 196.2,61.1 194.6,67.2 193.1,73.8 191.8,80.6 190.7,87.7 189.8,95.1 189.1,102.7 188.6,110.4 188.3,118.2 188.2,126.0 188.3,133.8 188.6,141.6 189.1,149.3 189.8,156.9 190.7,164.3 191.8,171.4 193.1,178.2 194.6,184.8 196.2,190.9 198.0,196.7 199.9,202.0 202.0,206.9 204.2,211.3 206.5,215.1 208.9,218.4 211.3,221.1 213.9,223.2 216.4,224.8 219.0,225.7 221.7,226.0 224.3,225.7 226.9,224.8 229.5,223.2 232.0,221.1 234.5,218.4 236.9,215.1 239.2,211.3 241.4,206.9 243.4,202.0 245.4,196.7 247.2,190.9 248.8,184.8 250.3,178.2 251.5,171.4 252.6,164.3 253.5,156.9 254.3,149.3 254.8,141.6 255.1,133.8 255.2,126.0"/>
+<circle cx="221.7" cy="61.1" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="233.7" y="61.1" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">a</text>
+<circle cx="221.7" cy="104.4" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="233.7" y="104.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">b</text>
+<circle cx="221.7" cy="147.6" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="233.7" y="147.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">c</text>
+<circle cx="221.7" cy="190.9" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="233.7" y="190.9" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none">d</text>
+<line x1="64.4" y1="62.4" x2="216.0" y2="102.9"/>
+<polygon points="216.0,102.9 208.8,97.5 207.1,103.9" fill="#1e293b" stroke="none"/>
+<line x1="64.4" y1="107.0" x2="216.0" y2="187.8"/>
+<polygon points="216.0,187.8 210.2,181.0 207.1,186.9" fill="#1e293b" stroke="none"/>
+<line x1="64.4" y1="146.3" x2="216.0" y2="105.9"/>
+<polygon points="216.0,105.9 207.1,104.8 208.8,111.3" fill="#1e293b" stroke="none"/>
+<line x1="64.4" y1="187.0" x2="216.0" y2="65.7"/>
+<polygon points="216.0,65.7 207.4,68.3 211.6,73.5" fill="#1e293b" stroke="none"/>
+</svg>

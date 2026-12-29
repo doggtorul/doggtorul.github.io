@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372.0 308.0" width="372.0" height="308.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="372.0" height="308.0" fill="#ffffff" stroke="none"/>
+<line x1="26.0" y1="245.4" x2="346.0" y2="245.4"/>
+<polygon points="346.0,245.4 338.6,242.5 338.6,248.4" fill="#1e293b" stroke="none"/>
+<text x="346.0" y="258.4" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">x</text>
+<line x1="71.7" y1="282.0" x2="71.7" y2="26.0"/>
+<polygon points="71.7,26.0 68.7,33.4 74.7,33.4" fill="#1e293b" stroke="none"/>
+<text x="58.7" y="26.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">y</text>
+<text x="62.5" y="254.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">O</text>
+<line x1="71.7" y1="245.4" x2="254.6" y2="199.7"/>
+<line x1="71.7" y1="245.4" x2="117.4" y2="108.3"/>
+<line x1="71.7" y1="245.4" x2="300.3" y2="62.6"/>
+<line x1="254.6" y1="199.7" x2="300.3" y2="62.6" stroke-dasharray="5 4"/>
+<line x1="117.4" y1="108.3" x2="300.3" y2="62.6" stroke-dasharray="5 4"/>
+<circle cx="254.6" cy="199.7" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="267.6" y="207.2" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">z</text>
+<circle cx="117.4" cy="108.3" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="109.9" y="95.3" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">w</text>
+<circle cx="300.3" cy="62.6" r="2.6" fill="#1e293b" stroke="none"/>
+<text x="307.8" y="49.6" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="#ffffff" stroke-width="4" paint-order="stroke">z + w</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282.0 282.0" width="282.0" height="282.0" font-family="'Times New Roman', Times, serif" font-size="17" font-style="italic" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect width="282.0" height="282.0" fill="#ffffff" stroke="none"/>
+<circle cx="49.0" cy="233.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="49.0" cy="187.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="49.0" cy="141.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="49.0" cy="95.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="49.0" cy="49.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="95.0" cy="233.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="95.0" cy="187.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="95.0" cy="141.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="95.0" cy="95.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="95.0" cy="49.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="141.0" cy="233.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="141.0" cy="187.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="141.0" cy="141.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="141.0" cy="95.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="141.0" cy="49.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="187.0" cy="233.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="187.0" cy="187.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="187.0" cy="141.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="187.0" cy="95.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="187.0" cy="49.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="233.0" cy="233.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="233.0" cy="187.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="233.0" cy="141.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="233.0" cy="95.0" r="2.6" fill="#1e293b" stroke="none"/>
+<circle cx="233.0" cy="49.0" r="2.6" fill="#1e293b" stroke="none"/>
+<polyline points="72.0,256.0 72.0,210.0 26.0,210.0"/>
+<text x="49.0" y="268.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal">1</tspan></text>
+<polyline points="118.0,256.0 118.0,164.0 26.0,164.0"/>
+<text x="95.0" y="268.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal">3</tspan></text>
+<polyline points="164.0,256.0 164.0,118.0 26.0,118.0"/>
+<text x="141.0" y="268.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal">5</tspan></text>
+<polyline points="210.0,256.0 210.0,72.0 26.0,72.0"/>
+<text x="187.0" y="268.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal">7</tspan></text>
+<polyline points="256.0,256.0 256.0,26.0 26.0,26.0"/>
+<text x="233.0" y="268.0" text-anchor="middle" dominant-baseline="central" fill="#1e293b" stroke="none"><tspan font-style="normal">9</tspan></text>
+<polyline points="26.0,26.0 26.0,256.0 256.0,256.0"/>
+</svg>
